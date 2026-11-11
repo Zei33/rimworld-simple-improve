@@ -63,11 +63,11 @@ Veuillez signaler tout problème sur https://github.com/Zei33/rimworld-simple-im
 
 [hr][/hr] 
 
-[img]https://api.p.hex.pro/media/e24500bb4294faf0a37554444c5b9ff6bdb7c600b69ffba878fc6475834a1b21.png[/img]
+[img]https://api.p.hex.pro/media/110c4b8f2441db8bf98caefe9cd75558b87815a9e9b7728f3d1e953c08fe7091.png[/img]
 
 [b]Soutenir ce mod[/b]
 Le temps que j'y passe est financé par les logiciels que j'écris chez [url=https://hex.pro]Hex Pro[/url].
-[url=https://apps.hex.pro/fr/hex-nfc?from=rimworld]Hex NFC[/url] : Une application NFC de niveau professionnel, pour tout le monde. iPhone · iOS 17+. Bientôt sur l'App Store.
+[url=https://apps.hex.pro/fr/sol?from=rimworld]Sol Alarm[/url] : Le réveil qu'on ne peut pas tromper. iPhone · iPad · iOS 26.1+ · Bientôt sur Android. Bientôt sur l'App Store.
 [i]Un simple coup d'œil me suffit, et il reste entièrement facultatif.[/i]
 
 [hr][/hr] 

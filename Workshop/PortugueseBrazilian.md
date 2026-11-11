@@ -64,11 +64,11 @@ Por favor, reporte quaisquer problemas em https://github.com/Zei33/rimworld-simp
 
 [hr][/hr] 
 
-[img]https://api.p.hex.pro/media/ba2705bc89cdd7d4a684b47fe6dfa508c6b62b932f8c6fb94cbdbb5d0d5cf238.png[/img]
+[img]https://api.p.hex.pro/media/5f40734bf1af3b65afad69afed6cab358d877599aaa6b628326ee0c1f49a9a2a.png[/img]
 
 [b]Apoiar este mod[/b]
 O tempo que dedico a isso é pago pelo software que escrevo na [url=https://hex.pro]Hex Pro[/url].
-[url=https://apps.hex.pro/pt-BR/hex-nfc?from=rimworld]Hex NFC[/url]: Um aplicativo NFC de nível profissional, para qualquer pessoa. iPhone · iOS 17+. Em breve na App Store.
+[url=https://apps.hex.pro/pt-BR/sol?from=rimworld]Sol Alarm[/url]: O despertador que você não consegue enganar. iPhone · iPad · iOS 26.1+ · Android em breve. Em breve na App Store.
 [i]Uma olhada já me basta, e nem isso é obrigatório.[/i]
 
 [hr][/hr] 

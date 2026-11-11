@@ -63,11 +63,11 @@
 
 [hr][/hr] 
 
-[img]https://api.p.hex.pro/media/9be887f4a9c6bcc033dedb49887fc208f9f02209079592dee7a08671857788f1.png[/img]
+[img]https://api.p.hex.pro/media/e893b878ad2df8bb768a3d2d72e3a22dd8b29a32099e75f13901b10468504f37.png[/img]
 
 [b]关于支持本模组[/b]
 我有时间维护本模组，靠的是我在 [url=https://hex.pro]Hex Pro[/url] 开发的软件带来的收入。
-[url=https://apps.hex.pro/zh/hex-nfc?from=rimworld]Hex NFC[/url]：具备专业级功能的 NFC 应用，人人都能使用。iPhone · iOS 17 及以上，即将登陆 App Store。
+[url=https://apps.hex.pro/zh/sol?from=rimworld]Sol Alarm[/url]：骗不过去的闹钟。iPhone · iPad · iOS 26.1 及以上 · Android 版即将推出，即将登陆 App Store。
 我想请你做的就只有去看一眼，不看也完全没关系。
 
 [hr][/hr] 

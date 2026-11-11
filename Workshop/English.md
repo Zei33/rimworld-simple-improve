@@ -64,11 +64,11 @@ Please report any issues to https://github.com/Zei33/rimworld-simple-improve/iss
 
 [hr][/hr] 
 
-[img]https://api.p.hex.pro/media/a6fb5dbb2c183ebde86ab172147862becbb5ceeed8801791838a6101368e200a.png[/img]
+[img]https://api.p.hex.pro/media/511b7d366fa06aa4604b507203edf006438b0aca09b4bf0f1cd4dfb08fa0314b.png[/img]
 
 [b]Supporting this mod[/b]
 The time this takes is paid for by the software I write at [url=https://hex.pro]Hex Pro[/url].
-[url=https://apps.hex.pro/hex-nfc?from=rimworld]Hex NFC[/url]: A professional grade NFC app for everyone. iPhone · iOS 17+. Coming to the App Store.
+[url=https://apps.hex.pro/sol?from=rimworld]Sol Alarm[/url]: The alarm you can't cheat. iPhone · iPad · iOS 26.1+ · Android coming soon. Coming to the App Store.
 [i]Having a look is the whole of the ask, and it is genuinely optional.[/i]
 
 [hr][/hr] 

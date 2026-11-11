@@ -64,11 +64,11 @@
 
 [hr][/hr] 
 
-[img]https://api.p.hex.pro/media/f8d6a89ba7468b39214c8883f23b1282489758058558e80aa2b7694a1c7a10ee.png[/img]
+[img]https://api.p.hex.pro/media/594118037b80ce4fd4aa267b93aa2ef4683a48fdd60453197538eac50bb14f74.png[/img]
 
 [b]このModへの支援について[/b]
 このModにかける時間は、[url=https://hex.pro]Hex Pro[/url] で作っているソフトウェアの収入でまかなっています。
-[url=https://apps.hex.pro/ja/hex-nfc?from=rimworld]Hex NFC[/url]：どなたでも使える、プロ仕様の NFC アプリです。iPhone · iOS 17 以降、App Store で近日公開。
+[url=https://apps.hex.pro/ja/sol?from=rimworld]Sol Alarm[/url]：ごまかせない目覚まし。iPhone · iPad · iOS 26.1 以降 · Android 版は近日公開、App Store で近日公開。
 お願いするのは見ていただくことだけで、本当に任意です。
 
 [hr][/hr] 

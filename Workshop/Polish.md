@@ -64,11 +64,11 @@ Prosimy zgłaszać wszelkie problemy na https://github.com/Zei33/rimworld-simple
 
 [hr][/hr] 
 
-[img]https://api.p.hex.pro/media/95d0151d1bb22800ebf1bf66d8cbf14fc6b85a32ded27ecbbba58daaefa33131.png[/img]
+[img]https://api.p.hex.pro/media/edaf6ac7e91050b8bd6e8ca738420973e637c8440a9024aba757c6ed9157d650.png[/img]
 
 [b]Wsparcie dla tego moda[/b]
 Za czas, który na to poświęcam, płaci oprogramowanie, które piszę w [url=https://hex.pro]Hex Pro[/url].
-[url=https://apps.hex.pro/hex-nfc?from=rimworld]Hex NFC[/url]: Aplikacja NFC o profesjonalnych możliwościach, dostępna dla każdego. iPhone · iOS 17+. Wkrótce w App Store.
+[url=https://apps.hex.pro/sol?from=rimworld]Sol Alarm[/url]: Budzik, którego nie da się oszukać. iPhone · iPad · iOS 26.1+ · Wkrótce na Androida. Wkrótce w App Store.
 [i]Cała prośba to zajrzeć i naprawdę nie ma żadnego obowiązku.[/i]
 
 [hr][/hr] 

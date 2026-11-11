@@ -64,11 +64,11 @@
 
 [hr][/hr] 
 
-[img]https://api.p.hex.pro/media/a101086da0cf95f041adfb4769b063bbbd29d7a5b82fa13cace8f4d4b25ec89f.png[/img]
+[img]https://api.p.hex.pro/media/7f97178305b26e4be868e2704678646b5567d45f6195e236c751517c42bee65c.png[/img]
 
 [b]Поддержка этого мода[/b]
 Время на это оплачивают программы, которые я пишу в [url=https://hex.pro]Hex Pro[/url].
-[url=https://apps.hex.pro/hex-nfc?from=rimworld]Hex NFC[/url]: Приложение профессионального уровня для работы с NFC, доступное каждому. iPhone · iOS 17+. Скоро в App Store.
+[url=https://apps.hex.pro/sol?from=rimworld]Sol Alarm[/url]: Будильник, который не обмануть. iPhone · iPad · iOS 26.1+ · Скоро на Android. Скоро в App Store.
 [i]Прошу только заглянуть, но это совершенно необязательно.[/i]
 
 [hr][/hr] 
