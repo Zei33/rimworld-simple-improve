@@ -1,7 +1,7 @@
 # Simple Improve 1.1.0
 
-Not a store page. This is the text to post as a Workshop comment when 1.1.0 goes up,
-because the in-game uploader hardcodes its own change note and cannot write one.
+Not a store page. This is the text for the 1.1.0 change note on the Steam website, replacing
+the one the in-game uploader generates for itself.
 
 ---
 
