@@ -64,11 +64,11 @@
 
 [hr][/hr] 
 
-[img]https://api.p.hex.pro/media/7f97178305b26e4be868e2704678646b5567d45f6195e236c751517c42bee65c.png[/img]
+[img]https://api.p.hex.pro/media/e306037219ff62079b39f6d7e258f48ebab6fda8efc7c7c7e803aa9c3835cdf0.png[/img]
 
 [b]Поддержка этого мода[/b]
-Время на это оплачивают программы, которые я пишу в [url=https://hex.pro]Hex Pro[/url].
-[url=https://apps.hex.pro/sol?from=rimworld]Sol Alarm[/url]: Будильник, который не обмануть. iPhone · iPad · iOS 26.1+ · Скоро на Android. Скоро в App Store.
+Посмотрите и другие мои проекты в [url=https://hex.pro]Hex Pro[/url].
+[url=https://apps.hex.pro/sol?from=rimworld]Sol Alarm[/url]: Сдержите обещание, данное себе вчера вечером. iPhone · iPad · iOS 18+ · Скоро на Android. Скачать в App Store.
 [i]Прошу только заглянуть, но это совершенно необязательно.[/i]
 
 [hr][/hr] 

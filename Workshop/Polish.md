@@ -64,11 +64,11 @@ Prosimy zgłaszać wszelkie problemy na https://github.com/Zei33/rimworld-simple
 
 [hr][/hr] 
 
-[img]https://api.p.hex.pro/media/edaf6ac7e91050b8bd6e8ca738420973e637c8440a9024aba757c6ed9157d650.png[/img]
+[img]https://api.p.hex.pro/media/37b434fd097494b8ecac36934047020e74f220e0df66e23d5fdd6abcf7ba49ee.png[/img]
 
 [b]Wsparcie dla tego moda[/b]
-Za czas, który na to poświęcam, płaci oprogramowanie, które piszę w [url=https://hex.pro]Hex Pro[/url].
-[url=https://apps.hex.pro/sol?from=rimworld]Sol Alarm[/url]: Budzik, którego nie da się oszukać. iPhone · iPad · iOS 26.1+ · Wkrótce na Androida. Wkrótce w App Store.
+Zajrzyj do moich innych projektów w [url=https://hex.pro]Hex Pro[/url].
+[url=https://apps.hex.pro/sol?from=rimworld]Sol Alarm[/url]: Dotrzymaj obietnicy złożonej sobie wczoraj wieczorem. iPhone · iPad · iOS 18+ · Wkrótce na Androida. Pobierz z App Store.
 [i]Cała prośba to zajrzeć i naprawdę nie ma żadnego obowiązku.[/i]
 
 [hr][/hr] 

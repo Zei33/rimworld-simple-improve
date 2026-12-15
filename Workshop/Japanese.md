@@ -64,11 +64,11 @@
 
 [hr][/hr] 
 
-[img]https://api.p.hex.pro/media/594118037b80ce4fd4aa267b93aa2ef4683a48fdd60453197538eac50bb14f74.png[/img]
+[img]https://api.p.hex.pro/media/59f2680e15835e9f9a454eeb600f0baea53958446f97fb87c9d816c583db3931.png[/img]
 
 [b]このModへの支援について[/b]
-このModにかける時間は、[url=https://hex.pro]Hex Pro[/url] で作っているソフトウェアの収入でまかなっています。
-[url=https://apps.hex.pro/ja/sol?from=rimworld]Sol Alarm[/url]：ごまかせない目覚まし。iPhone · iPad · iOS 26.1 以降 · Android 版は近日公開、App Store で近日公開。
+[url=https://hex.pro]Hex Pro[/url] で作っている他のプロジェクトもぜひご覧ください。
+[url=https://apps.hex.pro/ja/sol?from=rimworld]Sol アラーム[/url]：ゆうべの自分との約束を守る。iPhone · iPad · iOS 18 以降 · Android 版は近日公開、App Store でダウンロード。
 お願いするのは見ていただくことだけで、本当に任意です。
 
 [hr][/hr] 

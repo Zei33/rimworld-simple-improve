@@ -63,11 +63,11 @@
 
 [hr][/hr] 
 
-[img]https://api.p.hex.pro/media/e893b878ad2df8bb768a3d2d72e3a22dd8b29a32099e75f13901b10468504f37.png[/img]
+[img]https://api.p.hex.pro/media/030933431b9e36d4eedca6832c59e71931714c7ae91d5a0146804ad1d7d7a738.png[/img]
 
 [b]关于支持本模组[/b]
-我有时间维护本模组，靠的是我在 [url=https://hex.pro]Hex Pro[/url] 开发的软件带来的收入。
-[url=https://apps.hex.pro/zh/sol?from=rimworld]Sol Alarm[/url]：骗不过去的闹钟。iPhone · iPad · iOS 26.1 及以上 · Android 版即将推出，即将登陆 App Store。
+欢迎看看我在 [url=https://hex.pro]Hex Pro[/url] 的其他项目。
+[url=https://apps.hex.pro/zh/sol?from=rimworld]Sol 闹钟[/url]：兑现昨晚对自己的承诺。iPhone · iPad · iOS 18 及以上 · Android 版即将推出，在 App Store 下载。
 我想请你做的就只有去看一眼，不看也完全没关系。
 
 [hr][/hr] 

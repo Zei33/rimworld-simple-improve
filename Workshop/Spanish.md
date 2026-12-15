@@ -64,11 +64,11 @@ Por favor, reporta cualquier problema en https://github.com/Zei33/rimworld-simpl
 
 [hr][/hr] 
 
-[img]https://api.p.hex.pro/media/953a3b6a712236f5b169bba9f811a7c8ab8fb8afa67efc04d44be3d3a55b669e.png[/img]
+[img]https://api.p.hex.pro/media/206d32a66b84cbf8e9bed8f7f2b90535e7c8c8f46d8638475124d6bbc38652c7.png[/img]
 
 [b]Apoyar este mod[/b]
-El tiempo que dedico a esto lo paga el software que escribo en [url=https://hex.pro]Hex Pro[/url].
-[url=https://apps.hex.pro/es/sol?from=rimworld]Sol Alarm[/url]: La alarma que no puedes engañar. iPhone · iPad · iOS 26.1+ · Próximamente en Android. Próximamente en el App Store.
+Echa un vistazo a mis otros proyectos en [url=https://hex.pro]Hex Pro[/url].
+[url=https://apps.hex.pro/es/sol?from=rimworld]Despertador Sol[/url]: Cumple lo que te prometiste anoche. iPhone · iPad · iOS 18+ · Próximamente en Android. Descargar en el App Store.
 [i]Con mirar la app me basta, y ni eso es obligatorio.[/i]
 
 [hr][/hr] 
