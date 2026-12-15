@@ -162,7 +162,17 @@ namespace SimpleImprove.Tests
                     + "patch xpaths still select something.");
             }
 
-            var full = Path.Combine(rimWorldDir, "Data", dataRelativePath);
+            // 1.7.5037 moved the game's Data folder from the install root into RimWorld.app.
+            // Resolved before the Assume below rather than inside it: a wrong Data path would
+            // otherwise read as "Biotech not installed" and drop these tests silently.
+            var dataDir = Path.Combine(rimWorldDir, "Data");
+            if (!Directory.Exists(dataDir))
+            {
+                dataDir = Path.Combine(rimWorldDir, "RimWorld.app", "Data");
+            }
+            Assert.That(Directory.Exists(dataDir), Is.True,
+                "No Data directory under RimWorldDir or its RimWorld.app: " + rimWorldDir);
+            var full = Path.Combine(dataDir, dataRelativePath);
 
             // Biotech is a paid DLC. The mod ships <success>Always</success> precisely so a player
             // without it sees nothing, so the suite must not assume more than the mod does. Skipping
