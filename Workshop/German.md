@@ -64,7 +64,7 @@ Bitte melden Sie alle Probleme an https://github.com/Zei33/rimworld-simple-impro
 
 [hr][/hr] 
 
-[img]https://api.p.hex.pro/media/f7c6ca584f756dd432ada32404bd1e1e2f48e783eebd20e392db2a3c81ea2927.png[/img]
+[url=https://apps.hex.pro/sol?from=rimworld][img]https://api.p.hex.pro/media/f7c6ca584f756dd432ada32404bd1e1e2f48e783eebd20e392db2a3c81ea2927.png[/img][/url]
 
 [b]Diese Mod unterstützen[/b]
 Schau dir gern meine anderen Projekte bei [url=https://hex.pro]Hex Pro[/url] an.

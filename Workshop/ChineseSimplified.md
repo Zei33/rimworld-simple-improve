@@ -63,7 +63,7 @@
 
 [hr][/hr] 
 
-[img]https://api.p.hex.pro/media/030933431b9e36d4eedca6832c59e71931714c7ae91d5a0146804ad1d7d7a738.png[/img]
+[url=https://apps.hex.pro/zh/sol?from=rimworld][img]https://api.p.hex.pro/media/030933431b9e36d4eedca6832c59e71931714c7ae91d5a0146804ad1d7d7a738.png[/img][/url]
 
 [b]关于支持本模组[/b]
 欢迎看看我在 [url=https://hex.pro]Hex Pro[/url] 的其他项目。

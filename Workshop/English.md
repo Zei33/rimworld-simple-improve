@@ -64,7 +64,7 @@ Please report any issues to https://github.com/Zei33/rimworld-simple-improve/iss
 
 [hr][/hr] 
 
-[img]https://api.p.hex.pro/media/8c69d497597ca0d5480ff8021fd58da46c5bd51433aac7103ee185281ab3e285.png[/img]
+[url=https://apps.hex.pro/sol?from=rimworld][img]https://api.p.hex.pro/media/8c69d497597ca0d5480ff8021fd58da46c5bd51433aac7103ee185281ab3e285.png[/img][/url]
 
 [b]Supporting this mod[/b]
 Check out my other projects at [url=https://hex.pro]Hex Pro[/url].

@@ -64,7 +64,7 @@
 
 [hr][/hr] 
 
-[img]https://api.p.hex.pro/media/59f2680e15835e9f9a454eeb600f0baea53958446f97fb87c9d816c583db3931.png[/img]
+[url=https://apps.hex.pro/ja/sol?from=rimworld][img]https://api.p.hex.pro/media/59f2680e15835e9f9a454eeb600f0baea53958446f97fb87c9d816c583db3931.png[/img][/url]
 
 [b]このModへの支援について[/b]
 [url=https://hex.pro]Hex Pro[/url] で作っている他のプロジェクトもぜひご覧ください。

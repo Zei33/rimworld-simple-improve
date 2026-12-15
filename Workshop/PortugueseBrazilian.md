@@ -64,7 +64,7 @@ Por favor, reporte quaisquer problemas em https://github.com/Zei33/rimworld-simp
 
 [hr][/hr] 
 
-[img]https://api.p.hex.pro/media/8e73a138e961a4dddc0602743672a0b030b1806be749a4adacfa9e3775a80326.png[/img]
+[url=https://apps.hex.pro/pt-BR/sol?from=rimworld][img]https://api.p.hex.pro/media/8e73a138e961a4dddc0602743672a0b030b1806be749a4adacfa9e3775a80326.png[/img][/url]
 
 [b]Apoiar este mod[/b]
 Conheça meus outros projetos na [url=https://hex.pro]Hex Pro[/url].

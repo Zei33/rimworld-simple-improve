@@ -64,7 +64,7 @@ Por favor, reporta cualquier problema en https://github.com/Zei33/rimworld-simpl
 
 [hr][/hr] 
 
-[img]https://api.p.hex.pro/media/206d32a66b84cbf8e9bed8f7f2b90535e7c8c8f46d8638475124d6bbc38652c7.png[/img]
+[url=https://apps.hex.pro/es/sol?from=rimworld][img]https://api.p.hex.pro/media/206d32a66b84cbf8e9bed8f7f2b90535e7c8c8f46d8638475124d6bbc38652c7.png[/img][/url]
 
 [b]Apoyar este mod[/b]
 Echa un vistazo a mis otros proyectos en [url=https://hex.pro]Hex Pro[/url].
