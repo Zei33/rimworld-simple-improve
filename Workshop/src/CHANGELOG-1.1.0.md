@@ -1,11 +1,3 @@
-# Simple Improve 1.1.0
-
-Not a store page. This is the text for the 1.1.0 change note on the Steam website, replacing
-the one the in-game uploader generates for itself. It is in Steam's own formatting, one line per
-paragraph or bullet, because Steam shows Markdown as typed and keeps every line break.
-
----
-
 [h1]Simple Improve 1.1.0[/h1]
 
 The first update since August 2025. Every open issue is fixed.
